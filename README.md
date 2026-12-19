@@ -1,16 +1,18 @@
-# REVA – Report & Valuable Assistance
+# REVA (Location-Based Lost and Found Application)
 
-\<p align="center">
-&#x20; \<img src="assets/images/reva-logo.png" width="180" alt="Logo REVA"/>
-\</p>
+<p align="center">
+  <img src="assets/images/reva-logo.png" width="180" alt="Logo REVA"/>
+</p>
 
-\<h2 align="center">REVA (Report & Valuable Assistance)\</h2>
+<h2 align="center">REVA (Report & Valuable Assistance)</h2>
 
-\<p align="center">   Aplikasi Pelaporan dan Pencarian Barang Hilang Berbasis Geospasial \</p>
+<p align="center">
+  Aplikasi Pelaporan dan Pencarian Barang Hilang Berbasis Geospasial
+</p>
 
 ## 1. Nama Produk
 
-**REVA (Report & Valuable Assistance)** merupakan aplikasi berbasis mobile yang dikembangkan untuk membantu masyarakat dalam melaporkan, menemukan, dan mencari barang hilang melalui pemanfaatan teknologi geospasial.
+**REVA Location-Based Lost and Found Application** merupakan aplikasi berbasis mobile yang dikembangkan untuk membantu mahasiswa Universitas Gadjah Madan dan sekitarnya dalam melaporkan, menemukan, dan mencari barang hilang melalui pemanfaatan teknologi geospasial.
 
 ## 2. Deskripsi Produk
 

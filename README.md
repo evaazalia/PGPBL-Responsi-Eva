@@ -71,11 +71,11 @@ Sumber data yang digunakan dalam pengembangan aplikasi REVA meliputi:
 
 ### D. Halaman Detail Laporan
 
-![Detail Laporan](assets/readme/detail-laporan.jpeg)
+![Detail Laporan](assets/readme/detail laporan.jpeg)
 
 ### E. Halaman Pencocokan Barang
 
-![REVA Match](assets/readme/reva-match.jpeg)
+![REVA Match](assets/readme/reva match.jpeg)
 
 ### F. Halaman Aktivitas
 

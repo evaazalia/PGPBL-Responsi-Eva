@@ -1,0 +1,45 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "reports": {
+      ".read": "auth != null",
+      "$id": {
+        ".write": "auth != null && (!data.exists() || data.child('ownerId').val() === auth.uid)",
+        ".validate": "newData.hasChildren(['type', 'title', 'category', 'ownerId', 'status', 'latitude', 'longitude', 'eventTime', 'createdAt']) && newData.child('ownerId').val() === auth.uid",
+        "type": { ".validate": "newData.val() === 'lost' || newData.val() === 'found'" },
+        "status": { ".validate": "newData.val() === 'open' || newData.val() === 'resolved'" },
+        "title": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+        "category": { ".validate": "newData.isString() && newData.val().length <= 30" },
+        "color": { ".validate": "newData.isString() && newData.val().length <= 30" },
+        "description": { ".validate": "newData.isString() && newData.val().length <= 300" },
+        "locationName": { ".validate": "newData.isString() && newData.val().length <= 80" },
+        "contact": { ".validate": "newData.isString() && newData.val().length <= 20" },
+        "latitude": { ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90" },
+        "longitude": { ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180" },
+        "eventTime": { ".validate": "newData.isNumber()" },
+        "createdAt": { ".validate": "newData.isNumber()" },
+        "updatedAt": { ".validate": "newData.isNumber()" },
+        "ownerId": { ".validate": "newData.isString()" },
+        "ownerName": { ".validate": "newData.isString() && newData.val().length <= 40" },
+        "thumb": { ".validate": "newData.isString() && newData.val().length < 60000" },
+        "$other": { ".validate": false }
+      }
+    },
+    "report_photos": {
+      "$id": {
+        ".read": "auth != null",
+        ".write": "auth != null && root.child('reports').child($id).child('ownerId').val() === auth.uid",
+        ".validate": "newData.isString() && newData.val().length < 700000"
+      }
+    },
+    "points": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
